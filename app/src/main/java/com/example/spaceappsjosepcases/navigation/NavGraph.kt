@@ -18,13 +18,13 @@ object Routes {
 
 @Composable
 fun AppNavGraph(
-    startDestination: String = Routes.SPLASH   // 👈 CLAVE
+    startDestination: String = Routes.SPLASH 
 ) {
     val navController = rememberNavController()
 
     NavHost(
         navController = navController,
-        startDestination = startDestination      // 👈 CLAVE
+        startDestination = startDestination     
     ) {
 
         composable(Routes.SPLASH) {
